@@ -1,0 +1,55 @@
+{
+  "name": "gikyapi-ai-sdk-provider",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Giky API (gikyapi.com) provider for the Vercel AI SDK \u2014 generate AI images, videos & audio with 54 live models (Nano Banana 3, GPT Image 2.5, Seedream 5, Seedance 2.5, Kling 4.0, HappyWan, Veo 3.1) using one API key.",
+  "license": "MIT",
+  "homepage": "https://gikyapi.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GikyAPI/gikyapi-ai-sdk-provider.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GikyAPI/gikyapi-ai-sdk-provider/issues"
+  },
+  "author": {
+    "name": "Giky API",
+    "email": "support@gikyapi.com",
+    "url": "https://gikyapi.com/"
+  },
+  "main": "./index.mjs",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "default": "./index.mjs"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.mjs",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test ./test.mjs"
+  },
+  "keywords": [
+    "ai-sdk",
+    "ai-sdk-provider",
+    "vercel-ai-sdk",
+    "gikyapi",
+    "giky",
+    "image-generation",
+    "video-generation",
+    "nano-banana-3",
+    "seedance",
+    "kling",
+    "gpt-image-2"
+  ],
+  "dependencies": {}
+}
