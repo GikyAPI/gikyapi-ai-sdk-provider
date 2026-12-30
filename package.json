@@ -1,8 +1,8 @@
 {
   "name": "gikyapi-ai-sdk-provider",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
-  "description": "Giky API (gikyapi.com) provider for the Vercel AI SDK \u2014 generate AI images, videos & audio with 54 live models (Nano Banana 3, GPT Image 2.5, Seedream 5, Seedance 2.5, Kling 4.0, HappyWan, Veo 3.1) using one API key.",
+  "description": "Giky API (gikyapi.com) provider for the Vercel AI SDK — generate AI images, videos & audio with 54 live models (Nano Banana 3, GPT Image 2.5, Seedream 5, Seedance 2.5, Kling 4.0, HappyWan, Veo 3.1) using one API key.",
   "license": "MIT",
   "homepage": "https://gikyapi.com/",
   "repository": {
